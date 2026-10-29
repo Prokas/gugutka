@@ -53,6 +53,8 @@ nice_view_spi: &spi0 {
     default_kscan: kscan {
         compatible = "zmk,kscan-gpio-direct";
         label = "KSCAN";
+        // bilo koji taster budi tastaturu iz sna
+        wakeup-source;
         // top left to bottom right
         input-gpios =
             <&gpio0 31 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
@@ -74,10 +76,9 @@ nice_view_spi: &spi0 {
         ;
     };
 
-
-    wakeup_g_key: wakeup_g_key {
-        compatible = "zmk,kscan-gpio-direct";
-        wakeup-source;
-        input-gpios = <&gpio0 9 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+    // bilo koji taster budi tastaturu i posle &soft_off
+    soft_off_wakers {
+        compatible = "zmk,soft-off-wakeup-sources";
+        wakeup-sources = <&default_kscan>;
     };
 };
