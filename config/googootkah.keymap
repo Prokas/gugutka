@@ -38,7 +38,7 @@
         numbers {
             label = "NUM";
             bindings = <
-&kp TAB  &kp LG(M)  &none  &kp LC(UP)  &none  &kp N7  &kp N8  &kp N9  &hl LALT KP_MINUS  &hl LGUI KP_ASTERISK  &hl LSHFT KP_SLASH  &kp RALT  &none  &kp N4  &kp N5  &kp N6  &hl LCTRL KP_PLUS  &none  &none  &none  &trans  &trans  &none  &kp N0  &kp N1  &kp N2  &kp N3  &none
+&kp TAB  &kp LG(M)  &none  &kp LC(UP)  &none  &kp N7  &kp N8  &kp N9  &kp LC(LA(LS(UP)))  &hl LGUI KP_ASTERISK  &hl LSHFT KP_SLASH  &kp RALT  &none  &kp N4  &kp N5  &kp N6  &hl LCTRL KP_PLUS  &kp LC(LA(LS(LEFT)))  &kp LC(LA(LS(RIGHT)))  &kp LC(LA(LS(DOWN)))  &trans  &trans  &none  &kp N0  &kp N1  &kp N2  &kp N3  &none
             >;
         };
 
