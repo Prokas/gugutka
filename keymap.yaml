@@ -37,7 +37,7 @@ layers:
   - '7'
   - '8'
   - '9'
-  - {t: KP MINUS, h: LALT}
+  - Meh+ UP
   - {t: KP ASTERISK, h: LGUI}
   - {t: KP SLASH, h: LSHFT}
   - RALT
@@ -46,9 +46,9 @@ layers:
   - '5'
   - '6'
   - {t: KP PLUS, h: LCTRL}
-  - ''
-  - ''
-  - ''
+  - Meh+ LEFT
+  - Meh+ RIGHT
+  - Meh+ DOWN
   - {type: held}
   - {t: ▽, type: trans}
   - ''
